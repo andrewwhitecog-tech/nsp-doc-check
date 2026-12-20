@@ -1,0 +1,45 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "nsp-doc-check"
+version = "1.0.0"
+description = "Offline plain-language readability (Flesch-Kincaid), WCAG HTML accessibility, and broken internal link auditor for nonprofits, educators, docs, and static sites (MIT, stdlib-only)."
+readme = "README.md"
+license = { text = "MIT" }
+requires-python = ">=3.10"
+authors = [{ name = "Andrew White Jr. / NorthStar Prime" }]
+keywords = ["accessibility", "wcag", "readability", "plain-language", "links", "html", "markdown", "offline", "cli"]
+classifiers = [
+    "Development Status :: 5 - Production/Stable",
+    "Environment :: Console",
+    "Intended Audience :: End Users/Desktop",
+    "Intended Audience :: Developers",
+    "Intended Audience :: Education",
+    "License :: OSI Approved :: MIT License",
+    "Operating System :: OS Independent",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3.10",
+    "Programming Language :: Python :: 3.11",
+    "Programming Language :: Python :: 3.12",
+    "Programming Language :: Python :: 3.13",
+    "Programming Language :: Python :: 3.14",
+    "Topic :: Documentation",
+    "Topic :: Text Processing :: Linguistic",
+]
+
+[project.urls]
+Homepage = "https://github.com/andrewwhitecog-tech/nsp-doc-check"
+Repository = "https://github.com/andrewwhitecog-tech/nsp-doc-check"
+Issues = "https://github.com/andrewwhitecog-tech/nsp-doc-check/issues"
+
+[project.scripts]
+doc-check = "nsp_doc_check.cli:main"
+nsp-doc-check = "nsp_doc_check.cli:main"
+
+[tool.setuptools.packages.find]
+include = ["nsp_doc_check*"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
